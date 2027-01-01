@@ -1,0 +1,16 @@
+# What the fonts that make-ttf.py makes are called, if it can't be “Tuned” and the name of the original. Some licenses reserve names for the
+# originals, and nothing that was changed may have those.
+#
+# family           name here
+Carlito            Tuned Carl
+CascadiaCode       Tuned Casc Mono
+Comfortaa          Tuned Comfy
+IBMPlexMono        Tuned IBM Mono
+IBMPlexSans        Tuned IBM Sans
+Lato               Tuned Lat
+LiberationMono     Tuned Lib Mono
+LiberationSans     Tuned Lib Sans
+LiberationSerif    Tuned Lib Serif
+Quicksand          Tuned Quick
+SourceSerif4       Tuned Src Serif
+Ubuntu             Tuned Ubu
