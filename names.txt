@@ -5,8 +5,8 @@
 Carlito            Tuned Carl
 CascadiaCode       Tuned Casc Mono
 Comfortaa          Tuned Comfy
-IBMPlexMono        Tuned IBM Mono
-IBMPlexSans        Tuned IBM Sans
+IBMPlexMono        Tuned Plx Mono
+IBMPlexSans        Tuned Plx Sans
 Lato               Tuned Lat
 LiberationMono     Tuned Lib Mono
 LiberationSans     Tuned Lib Sans

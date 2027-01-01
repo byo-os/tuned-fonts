@@ -27,6 +27,7 @@ from fontTools.ttLib import TTFont, newTable
 
 HERE = pathlib.Path(__file__).resolve().parent
 PIXEL = 64
+OFL = "This Font Software is licensed under the SIL Open Font License, Version 1.1. https://openfontlicense.org"
 WEIGHTS = {100: "Thin", 200: "ExtraLight", 300: "Light", 400: "Regular", 500: "Medium", 600: "SemiBold", 700: "Bold", 800: "ExtraBold", 900: "Black"}
 
 
@@ -140,7 +141,7 @@ def build(data, source, name, style, weight, is_italic, out):
         "version": "Version 1.000",
         "psName": re.sub(r"[^A-Za-z0-9-]", "", f"{family}-{style}"),
         "description": f"Letters in whole pixels for a size of {size} pixels, made from {text_of(source, 16, 1)} by github.com/byo-os/tuned-fonts. Not the original font.",
-        "licenseDescription": text_of(source, 13),
+        "licenseDescription": OFL if "OFL" in text_of(source, 14) + text_of(source, 0) else text_of(source, 13),
         "licenseInfoURL": text_of(source, 14),
     }
     if not is_plain:

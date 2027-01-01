@@ -1,0 +1,35 @@
+# Which fonts the letters in tuned/ are for: packages of Ubuntu 24.04 with their checksum, and files of byo-os/byo-os (assets/fonts). See
+# make-release.sh.
+#
+# package, SHA-256, files
+fonts-cantarell 53f3874cef4e8a1424eadd0f1f6ffda48ed4a36cd13d7cb0c255754f2a7eef11 Cantarell-Regular.otf Cantarell-Bold.otf
+fonts-crosextra-carlito c238087a909a4f1d1c5c1a5e1ed42ab9cb522f09ea2715e8deab6ee2751b9a01 Carlito-Regular.ttf Carlito-Italic.ttf Carlito-Bold.ttf Carlito-BoldItalic.ttf
+fonts-cascadia-code 74e0e0d3149da25e1245972d101bbfc87f709cf1955f62bb7adddecb6bcf2a4c CascadiaCode.ttf
+fonts-dejavu-core 40049660c194f3b8a2541fc7369efebb10e9f94bdac836a2f38fafedd10fa73a DejaVuSans.ttf DejaVuSans-Bold.ttf DejaVuSerif.ttf DejaVuSerif-Bold.ttf
+fonts-dejavu-extra 5502e5ccc416683e5251dc105b37be31158bc2e02133221e56524ea2a8e426fe DejaVuSans-Oblique.ttf DejaVuSans-BoldOblique.ttf DejaVuSerif-Italic.ttf DejaVuSerif-BoldItalic.ttf
+fonts-dejavu-mono 8a599d6553307db7ecb795d2f0e5a301e03234afc75c7358b0ba43466454c89a DejaVuSansMono.ttf DejaVuSansMono-Bold.ttf DejaVuSansMono-Oblique.ttf DejaVuSansMono-BoldOblique.ttf
+fonts-hack 7c52cc5c7cb25241d5b804efe8b18f3693b368387bf36ba6fec3b7545e88fcb5 Hack-Regular.ttf Hack-Italic.ttf Hack-Bold.ttf Hack-BoldItalic.ttf
+fonts-ibm-plex 31092f3a2dbf014ce6d12f40c46772dc15d5e6ee8e82ed9f42dc4a4dfc81c86d IBMPlexMono-Regular.ttf IBMPlexMono-Italic.ttf IBMPlexMono-Medium.ttf IBMPlexMono-SemiBold.ttf IBMPlexMono-Bold.ttf IBMPlexMono-BoldItalic.ttf IBMPlexSans-Regular.ttf IBMPlexSans-Italic.ttf IBMPlexSans-Medium.ttf IBMPlexSans-SemiBold.ttf IBMPlexSans-Bold.ttf IBMPlexSans-BoldItalic.ttf
+fonts-inconsolata d9ab624a090009b9b96a453e99a6674baf1bb1e95779ecd253815c19fad00019 Inconsolata.otf
+fonts-lato f99ebf69230ee90e032a662a6cebddbc3905f038ee80f6577d56ebed3fc5c2be Lato-Regular.ttf Lato-Italic.ttf Lato-Medium.ttf Lato-Semibold.ttf Lato-Bold.ttf Lato-BoldItalic.ttf
+fonts-montserrat 6950dacd8f74a61fd99aa8e8fb5bd8709dbac0636642d96318f270d271d6fcd7 Montserrat-Regular.ttf Montserrat-Italic.ttf Montserrat-Medium.ttf Montserrat-SemiBold.ttf Montserrat-Bold.ttf Montserrat-BoldItalic.ttf
+fonts-noto-core 4fee136cb12fc197703a340e010478f780a41044339fcefbd78ed9aa96c8b617 NotoSans-Regular.ttf NotoSans-Italic.ttf NotoSans-Bold.ttf NotoSans-BoldItalic.ttf NotoSerif-Regular.ttf NotoSerif-Italic.ttf NotoSerif-Bold.ttf NotoSerif-BoldItalic.ttf
+fonts-open-sans d7b1f2d7f39da18e4e3de703e25bb91b09757e8a70bae037ae57410a7fd57a10 OpenSans-Regular.ttf OpenSans-Italic.ttf OpenSans-Semibold.ttf OpenSans-Bold.ttf OpenSans-BoldItalic.ttf
+fonts-quicksand 76badd4cc301d12e090acf87719eaff26485f7e0f61a7e4ad70667a21ae2b546 Quicksand-Regular.ttf Quicksand-Medium.ttf Quicksand-Bold.ttf
+fonts-roboto-unhinted 21852f3ef1a13ae4cb9cfabd89a3cd0b3979f189bd14801d3010e8a7da3bff0e Roboto-Regular.ttf Roboto-Italic.ttf Roboto-Medium.ttf Roboto-Bold.ttf Roboto-BoldItalic.ttf
+fonts-roboto-slab 1bbfa95ee020378be302e9a0628839924ea40856fa70a4a14f6af4358d3a5bc5 RobotoSlab-Regular.otf RobotoSlab-Bold.otf
+fonts-ubuntu 52c09a231239029c0b53167d7dffd0c9d6a714d5eaf83e758fc15c9718e3b653 Ubuntu?wdth,wght?.ttf Ubuntu-Italic?wdth,wght?.ttf
+byo-os - Comfortaa-Bold.ttf Comfortaa-Medium.ttf Comfortaa-Regular.ttf Comfortaa-SemiBold.ttf
+byo-os - DMSerifText-Italic.ttf DMSerifText-Regular.ttf
+byo-os - FiraCode-Bold.ttf FiraCode-Medium.ttf FiraCode-Regular.ttf FiraCode-SemiBold.ttf
+byo-os - FiraMono-Bold.ttf FiraMono-Medium.ttf FiraMono-Regular.ttf
+byo-os - GeistMono-Italic.ttf GeistMono.ttf
+byo-os - Inter-Italic.ttf Inter.ttf
+byo-os - JetBrainsMono.ttf
+byo-os - LiberationMono-Bold.ttf LiberationMono-BoldItalic.ttf LiberationMono-Italic.ttf LiberationMono-Regular.ttf
+byo-os - LiberationSans-Bold.ttf LiberationSans-BoldItalic.ttf LiberationSans-Italic.ttf LiberationSans-Regular.ttf
+byo-os - LiberationSerif-Bold.ttf LiberationSerif-BoldItalic.ttf LiberationSerif-Italic.ttf LiberationSerif-Regular.ttf
+byo-os - Nunito-Italic.ttf Nunito.ttf
+byo-os - Signika.ttf
+byo-os - SourceSerif4-Italic.ttf SourceSerif4.ttf
+byo-os - VendSans-Bold.ttf VendSans-BoldItalic.ttf VendSans-Italic.ttf VendSans-Medium.ttf VendSans-Regular.ttf VendSans-SemiBold.ttf
