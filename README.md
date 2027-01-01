@@ -16,13 +16,13 @@ font: single letters, how wide strokes are, accents, and the space between lette
 
 ## TrueType fonts
 
-**[Download them](https://github.com/byo-os/tuned-fonts/releases/latest)**, as a zip file for each family, or all in one.
+**[Releases](https://github.com/byo-os/tuned-fonts/releases)** have them, as a zip file for each family, and all in one.
 
 - Each is for one size, which is in its name: “Tuned Inter 13px” only looks right at 13 pixels, or 26, 39 and so on. In points, that depends on
   the screen: at 96 dots per inch, 12 pixels are 9 points. Turn smooth edges off if there are any.
 - They have Latin, Greek and Cyrillic letters, and signs, as far as the original has them.
-- There are no ligatures. Words look exactly as in BYO/OS, except for a pixel between some capitals of Open Sans. The space between two of them can be a pixel more or less, as it depends on the letters on
-  both sides there.
+- There are no ligatures. Words look exactly as in BYO/OS, except for a pixel between some capitals of Open Sans. The space between two words can be
+  a pixel more or less, as it depends on the letters on both sides there.
 
 ### Making them
 
