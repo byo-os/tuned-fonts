@@ -13,3 +13,18 @@
 *  600      18-20  =2
 *  600      21-24  =3
 *  700-900  18-24  =3
+
+# These are bolder than others, and would look lighter at these sizes than at the next ones.
+DejaVuSans    700-900  23-24  =4
+DejaVuSerif   700-900  23-24  =4
+FiraCode      700-900  23-24  =4
+FiraMono      700-900  23-24  =4
+IBMPlexMono   700-900  24     =4
+IBMPlexSans   700-900  24     =4
+Inter         700-900  24     =4
+Montserrat    700-900  23-24  =4
+NotoSans      700-900  24     =4
+NotoSerif     700-900  24     =4
+OpenSans      700-900  24     =4
+Signika       700-900  24     =4
+SourceSerif4  700-900  23-24  =4
